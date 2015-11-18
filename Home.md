@@ -1,7 +1,7 @@
 <h1><u>Aardwolf Tintin Package</u></h1>
 <p>
 <b>OS</b>: Linux/Unix or Mac (Although these settings have been known to work with <a href='http://tintin.sourceforge.net/download.php'>Wintin++</a> as well)<br>
-<b>Requires</b>: <a href='http://tintin.sourceforge.net'>Tintin 2.00.7</a><br>
+<b>Requires</b>: <a href='http://tintin.sourceforge.net'>Tintin 2.00.7</a>+<br>
 <b>Recommended</b>: <a href='http://tmux.sourceforge.net'>Tmux 1.5</a> (or some comparable program).<br>
 <table cellpadding='5px' border='1'>
 <tr>
